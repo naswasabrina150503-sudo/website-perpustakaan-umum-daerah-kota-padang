@@ -1,0 +1,278 @@
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf8f8;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background-color: #7A0E1E;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    font-size: 14px;
+    color: #f5d9b8;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f2c879;
+}
+
+/* BERANDA */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(90, 10, 22, 0.68),
+        rgba(90, 10, 22, 0.68)),
+        url("images/gedung-perpustakan.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d9a441;
+    color: #4d0812;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #f2c879;
+}
+
+/* PROFIL */
+.profil {
+    padding: 65px 8%;
+}
+
+.profil h2,
+.layanan h2,
+.koleksi h2,
+.kontak h2 {
+    text-align: center;
+    color: #7A0E1E;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.profil-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.profil-content img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.profil-content div {
+    flex: 1;
+}
+
+.profil-content h3 {
+    color: #7A0E1E;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.profil-content p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* LAYANAN */
+.layanan {
+    padding: 65px 8%;
+    background-color: #f9ecec;
+}
+
+.subjudul {
+    text-align: center;
+    margin-top: -20px;
+    margin-bottom: 35px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    border-top: 4px solid #7A0E1E;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #7A0E1E;
+    margin-bottom: 12px;
+}
+
+/* KOLEKSI */
+.koleksi {
+    padding: 65px 8%;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding-bottom: 20px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    color: #7A0E1E;
+    padding: 12px 18px 5px;
+}
+
+.gallery-item p {
+    padding: 0 18px;
+}
+
+/* KONTAK */
+.kontak {
+    background-color: #f9ecec;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.kontak p {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #5A0A16;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .profil-content {
+        flex-direction: column;
+    }
+
+    .profil-content img {
+        width: 100%;
+    }
+
+    .card-container,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .profil,
+    .layanan,
+    .koleksi {
+        padding: 45px 6%;
+    }
+}
